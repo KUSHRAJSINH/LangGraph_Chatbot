@@ -1,0 +1,14 @@
+langgraph
+langchain
+openai
+faiss-cpu
+streamlit
+pypdf
+python-docx
+chromadb
+python-dotenv
+tiktoken
+
+
+
+#qwen 2.5 alibaba
